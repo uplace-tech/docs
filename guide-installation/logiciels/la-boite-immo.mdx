@@ -1,7 +1,7 @@
 ---
 title: "La Boîte Immo (Hektor) : installation Uplace"
 sidebarTitle: "La Boîte Immo (Hektor)"
-description: "Remontée des annonces incluse à partir du pack Max, et redirection des prises de contact dans Hektor."
+description: "Activer le connecteur Hektor pour importer vos annonces et leurs négociateurs, et rediriger vos prises de contact."
 icon: "laptop"
 ---
 
@@ -14,38 +14,50 @@ icon: "laptop"
 ## 1. Remontée et création d'une annonce
 
 <Check>
-  **Remontée incluse à partir du pack Max.** L'équipe Uplace met en place la récupération de vos annonces La Boîte Immo avec vous.
+  **Connexion native.** Uplace récupère directement les données de vos annonces Hektor, ainsi que le **négociateur** rattaché à chaque bien.
 </Check>
 
-Ce que vous obtenez dépend du pack Uplace souscrit par votre agence.
-
-| Votre pack | Remontée des annonces |
-| --- | --- |
-| **Pack Max** et au-delà | **Incluse**, l'équipe Uplace s'occupe de la mise en place |
-| Packs inférieurs | Créez vos lots par import d'URL ou saisie manuelle |
+L'activation se fait en deux temps : vous générez un **identifiant d'export** dans Uplace, puis vous le collez dans Hektor.
 
 <Steps>
-  <Step title="Vérifier votre pack">
-    Votre abonnement se consulte depuis [Mon agence](/mon-agence) > **Paramètres de l'agence**.
+  <Step title="Activer Hektor dans Uplace">
+    Allez dans [Mon agence](/mon-agence) > **Paramètres de l'agence** > **Multi-diffuseurs (CRM)**, puis activez **Hektor**.
+
+    Uplace crée la connexion et affiche votre **identifiant d'export**. Cliquez sur **Copier l'identifiant**.
+
+    <Frame>
+      ![Fenêtre Connexion CRM d'Uplace : Hektor actif, identifiant d'export et bouton Copier l'identifiant](/images/hektor-uplace-identifiant-export.png "Identifiant d'export Hektor dans Uplace")
+    </Frame>
   </Step>
-  <Step title="Demander la mise en place">
-    Écrivez à [contact@uplace.fr](mailto:contact@uplace.fr) en précisant votre logiciel : l'équipe Uplace étudie la connexion avec l'éditeur et vous indique le délai.
+  <Step title="Ouvrir la passerelle Uplace dans Hektor">
+    Connectez-vous à Hektor avec un **compte administrateur**, ouvrez l'onglet **Export**, puis cliquez sur le logo **Uplace** dans la liste des passerelles.
+
+    <Frame>
+      ![Page Exportations et multidiffusion de Hektor : passerelle Uplace dans la liste des portails](/images/hektor-export-passerelle-uplace.png "Passerelle Uplace dans l'onglet Export de Hektor")
+    </Frame>
+  </Step>
+  <Step title="Coller l'identifiant et régler la passerelle">
+    Dans la fenêtre **Configuration du portail**, renseignez les éléments suivants, puis cliquez sur **Sauvegarder et Activer**.
+
+    | Réglage | À faire | Ce que cela apporte |
+    | --- | --- | --- |
+    | **Identifiant d'export** | Collez l'identifiant copié dans Uplace | Relie votre Hektor à votre agence Uplace |
+    | **Utiliser les coordonnées négociateur** | Cochez la case | Uplace importe le négociateur en charge de chaque annonce |
+    | **Envoyer la position et l'adresse du bien** | Cochez la case | Uplace reçoit l'adresse postale du bien, nécessaire aux informations de visite |
+
+    <Frame>
+      ![Configuration du portail Uplace dans Hektor : identifiant d'export, coordonnées négociateur, adresse du bien et bouton Sauvegarder et Activer](/images/hektor-configuration-portail-uplace.png "Configuration de la passerelle Uplace dans Hektor")
+    </Frame>
   </Step>
 </Steps>
 
-### En attendant, créez vos lots dans Uplace
+<Warning>
+  Cochez bien **Envoyer la position et l'adresse du bien**. Sans l'adresse postale, Uplace ne dispose pas des informations de visite de vos biens.
+</Warning>
 
-<CardGroup cols={2}>
-  <Card title="Importer depuis une URL" icon="link" href="/creation-lot">
-    Collez le lien d'une annonce déjà publiée : Uplace préremplit les champs à l'étape suivante.
-  </Card>
-
-  <Card title="Saisie manuelle" icon="keyboard" href="/creation-lot">
-    Cliquez sur **Continuer sans importer**, puis renseignez tout vous-même.
-  </Card>
-</CardGroup>
-
-Le détail des cinq étapes est sur [Création d'un lot](/creation-lot).
+<Note>
+  Tant que Hektor n'a pas transmis de premier fichier, Uplace indique _En attente du premier fichier de votre CRM_. Vos annonces remontent ensuite dans [Lots en attente](/lots-en-attente), prêtes à être rapprochées, et les étapes 1 à 3 de la [création d'un lot](/creation-lot) arrivent pré-remplies.
+</Note>
 
 <div id="prises-de-contact" />
 
@@ -60,18 +72,18 @@ Le détail des cinq étapes est sur [Création d'un lot](/creation-lot).
     Cliquez sur votre **nom** en haut à droite, puis sur **Mon profil**.
 
     <Frame>
-      ![Capture D’écran 2026 09 09 À 17 09 41](/images/Capture-d’écran-2026-09-09-à-17.09.41.png "Capture D’écran 2026 09 09 À 17 09 41")
+      ![Capture D’écran 2026 09 09 À 17 09 41](/images/Capture-d’écran-2026-09-09-à-17.09.41.png "Capture D’écran 2026 09 09 À 17 09 41")
     </Frame>
   </Step>
   <Step title="Modifier votre adresse mail">
     Allez dans **Mon profil** > **Informations générales**, puis renseignez votre e-mail automatique dans le champ **Email de contact**.
 
     <Frame>
-      ![Capture D’écran 2026 09 09 À 17 10 43](/images/Capture-d’écran-2026-09-09-à-17.10.43.png "Capture D’écran 2026 09 09 À 17 10 43")
+      ![Capture D’écran 2026 09 09 À 17 10 43](/images/Capture-d’écran-2026-09-09-à-17.10.43.png "Capture D’écran 2026 09 09 À 17 10 43")
     </Frame>
 
     <Frame>
-      ![Capture D’écran 2026 09 09 À 17 11 24](/images/Capture-d’écran-2026-09-09-à-17.11.24.png "Capture D’écran 2026 09 09 À 17 11 24")
+      ![Capture D’écran 2026 09 09 À 17 11 24](/images/Capture-d’écran-2026-09-09-à-17.11.24.png "Capture D’écran 2026 09 09 À 17 11 24")
     </Frame>
   </Step>
 </Steps>
