@@ -1,0 +1,86 @@
+---
+title: "Site Laforêt : rediriger les prises de contact"
+sidebarTitle: "Laforêt"
+description: "Renseigner votre e-mail automatique Uplace comme contact location dans l'administration du site de votre agence Laforêt, bloc Paramètres de contact."
+icon: "tree"
+---
+
+Site concerné : le site internet de votre agence Laforêt. Le réglage se fait dans l'administration de ce site, celle qui affiche le bouton **Voir le site** en haut de l'écran.
+
+<Note>
+  Munissez-vous de votre **e-mail automatique** `nom-de-votre-agence@inbox.uplace.fr` : voir [Rediriger les prises de contact](/guide-installation/prises-de-contact).
+</Note>
+
+## Étapes
+
+<Steps>
+  <Step title="Ouvrir « Mes biens »">
+    Connectez-vous à l'administration de votre site Laforêt, puis cliquez sur **Mes biens** dans le menu de gauche.
+
+    <Frame>
+      ![Menu de l'administration du site Laforêt avec l'entrée Mes biens entourée](/images/laforet-site-mes-biens.png)
+    </Frame>
+
+    <Tip>
+      Si vous gérez plusieurs agences, vérifiez l'agence sélectionnée dans la liste déroulante en haut de l'écran : chaque agence a ses propres contacts, et donc son propre e-mail automatique Uplace.
+    </Tip>
+  </Step>
+  <Step title="Afficher les paramètres de contact">
+    Sous les compteurs de biens, repérez le bloc **Paramètres de contact**. S'il est replié, cliquez sur son titre pour l'ouvrir.
+
+    <Frame>
+      ![Bloc Paramètres de contact de la page Mes biens, avec son titre entouré](/images/laforet-site-parametres-contact.png)
+    </Frame>
+
+    Ce bloc permet de personnaliser les e-mails de contact pour chaque type de bien. Par défaut, c'est l'e-mail de votre agence qui est utilisé partout.
+  </Step>
+  <Step title="Renseigner l'e-mail de contact location">
+    Dans la colonne **Me contacter pour un bien à la location**, collez votre e-mail automatique dans le champ **Email**.
+
+    <Frame>
+      ![Champ Email de la colonne Me contacter pour un bien à la location, rempli avec l'e-mail automatique Uplace](/images/laforet-site-email-location.png)
+    </Frame>
+
+    <Warning>
+      Ne modifiez que la colonne **location**. La colonne **Me contacter pour un bien à l'achat** et les champs **Emails formulaire** (contact rappel, rendez-vous, estimation, syndic) restent sur l'adresse de votre agence : ils ne concernent pas les demandes de location.
+    </Warning>
+  </Step>
+  <Step title="Option : renseigner le numéro de l'assistant téléphonique IA">
+    Cette étape ne vous concerne que si vous avez activé l'option **assistant téléphonique IA** d'Uplace. Dans la même colonne, remplacez le contenu du champ **Téléphone** par le numéro de votre assistant téléphonique.
+
+    <Frame>
+      ![Champ Téléphone de la colonne Me contacter pour un bien à la location entouré](/images/laforet-site-telephone-location.png)
+    </Frame>
+
+    Si vous ne connaissez pas ce numéro, demandez-le à l'équipe Uplace. Sans cette option, laissez le numéro de votre agence.
+  </Step>
+  <Step title="Enregistrer avec « Éditer »">
+    Faites défiler jusqu'en bas du bloc, puis cliquez sur le bouton vert **Éditer** pour enregistrer.
+
+    <Frame>
+      ![Bouton vert Éditer en bas du bloc Paramètres de contact](/images/laforet-site-editer.png)
+    </Frame>
+
+    Ne cochez pas **Réappliquer à tous les biens**, juste au-dessus du bouton : cette case concerne la géolocalisation de vos biens, pas les contacts.
+  </Step>
+</Steps>
+
+## Vérifier que tout fonctionne
+
+À la prochaine demande de location reçue depuis votre site Laforêt, vérifiez qu'elle apparaît dans Uplace : sur la fiche du lot, section **Prises de contact**, ou en [lot en attente](/lots-en-attente) si le bien n'existe pas encore dans Uplace.
+
+<Note>
+  Cette page ne couvre que les demandes du **site de votre agence Laforêt**. Vos autres plateformes (SeLoger, Leboncoin, Bien'ici...) se règlent une par une : voir [Rediriger les prises de contact](/guide-installation/prises-de-contact).
+</Note>
+
+## Erreurs fréquentes à éviter
+
+<Warning>
+  - Coller l'e-mail automatique dans la colonne **achat** : vos demandes d'achat partiraient vers Uplace à la place de vos demandes de location.
+  - Quitter la page sans cliquer sur **Éditer** : la modification n'est pas enregistrée.
+  - Remplacer le **Téléphone** sans avoir activé l'assistant téléphonique IA : gardez alors le numéro de votre agence.
+</Warning>
+
+## Besoin d'aide ?
+
+L'équipe Uplace peut faire cette manipulation avec vous : [contact@uplace.fr](mailto:contact@uplace.fr), 04 82 53 15 81.
