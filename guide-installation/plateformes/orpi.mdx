@@ -19,23 +19,36 @@ Site concerné : [orpi.com](https://www.orpi.com/). Messagerie concernée : votr
 
 - Faites la manipulation **sur un ordinateur**, depuis la boîte Gmail `@orpi.com` qui reçoit les demandes de location du site Orpi.
 - Si ces demandes arrivent sur une **adresse partagée** (un groupe Google, par exemple `location.votre-agence@orpi.com`), faites la manipulation depuis la boîte Gmail d'**un seul** collaborateur qui reçoit ces demandes.
-- Repérez une **demande de location récente** reçue du site Orpi : elle sert à créer le filtre à l'étape 4.
+- Repérez une **demande de location récente** reçue du site Orpi : elle sert à créer le filtre à l'étape 3.
 
 ## Étapes
 
 <Steps>
   <Step title="Ajouter votre e-mail automatique comme adresse de transfert">
-    Dans Gmail, cliquez sur **Paramètres** (la roue crantée en haut à droite) > **Voir tous les paramètres**, puis ouvrez l'onglet **Transfert et POP/IMAP**.
+    Dans Gmail, cliquez sur **Paramètres** (la roue crantée en haut à droite), puis sur **Voir tous les paramètres**.
 
-    Dans la section **Transfert**, cliquez sur **Ajouter une adresse de transfert**, collez votre e-mail automatique, puis cliquez sur **Suivant** > **Continuer** > **OK**.
-  </Step>
-  <Step title="Faire valider l'adresse par l'équipe Uplace">
-    Gmail envoie un message de validation à l'adresse que vous venez d'ajouter. Ce message arrive chez Uplace, pas dans votre boîte : prévenez l'équipe Uplace ([contact@uplace.fr](mailto:contact@uplace.fr), 04 82 53 15 81), qui valide l'adresse pour vous.
+    <Frame caption="Cliquez sur la roue crantée, puis sur « Voir tous les paramètres »">
+      ![Roue crantée de Gmail et bouton Voir tous les paramètres](/images/orpi-gmail-parametres.png)
+    </Frame>
 
-    Tant que l'adresse n'est pas validée, vous ne pouvez pas la choisir dans un filtre.
+    Ouvrez l'onglet **Transfert et POP/IMAP**. Dans la section **Transfert**, cliquez sur **Ajouter une adresse de transfert**.
+
+    <Frame caption="Dans l'onglet « Transfert et POP/IMAP », cliquez sur « Ajouter une adresse de transfert »">
+      ![Onglet Transfert et POP/IMAP des paramètres Gmail avec le bouton Ajouter une adresse de transfert](/images/orpi-gmail-onglet-transfert.png)
+    </Frame>
+
+    Collez votre e-mail automatique, puis cliquez sur **Suivant** > **Continuer** > **OK**.
+
+    <Frame caption="Collez votre e-mail automatique, puis cliquez sur « Suivant »">
+      ![Fenêtre Ajouter une adresse de transfert avec l'e-mail automatique saisi et le bouton Suivant](/images/orpi-gmail-ajout-adresse.png)
+    </Frame>
+
+    <Note>
+      Aucune validation n'est à demander à l'équipe Uplace : passez directement à l'étape suivante.
+    </Note>
   </Step>
   <Step title="Laisser le transfert général désactivé">
-    Une fois l'adresse validée, actualisez la page et revenez dans l'onglet **Transfert et POP/IMAP**. Vérifiez que l'option **Désactiver le transfert** reste sélectionnée.
+    Actualisez la page et revenez dans l'onglet **Transfert et POP/IMAP**. Vérifiez que l'option **Désactiver le transfert** reste sélectionnée.
 
     <Warning>
       Ne sélectionnez pas **Transférer une copie des messages reçus à** : tous vos e-mails partiraient vers Uplace, pas seulement les demandes du site Orpi.
@@ -44,7 +57,17 @@ Site concerné : [orpi.com](https://www.orpi.com/). Messagerie concernée : votr
   <Step title="Créer le filtre des demandes du site Orpi">
     Ouvrez la demande de location repérée plus tôt et relevez l'adresse de l'expéditeur, sur la ligne **De**.
 
-    Dans la barre de recherche de Gmail, cliquez sur l'icône **Afficher les options de recherche**, puis saisissez cette adresse dans le champ **De**. Cliquez sur **Rechercher** pour contrôler que seules les demandes du site Orpi ressortent, puis sur **Créer un filtre**, en bas de la fenêtre des options de recherche.
+    Dans la barre de recherche de Gmail, cliquez sur l'icône **Afficher les options de recherche**.
+
+    <Frame caption="L'icône des options de recherche, à droite de la barre de recherche">
+      ![Barre de recherche Gmail avec l'icône Afficher les options de recherche](/images/orpi-gmail-options-recherche.png)
+    </Frame>
+
+    Saisissez cette adresse dans le champ **De**. Cliquez sur **Rechercher** pour contrôler que seules les demandes du site Orpi ressortent, puis sur **Créer un filtre**, en bas de la fenêtre des options de recherche.
+
+    <Frame caption="Saisissez l'adresse de l'expéditeur dans le champ « De » (ici une adresse d'exemple), puis cliquez sur « Créer un filtre »">
+      ![Options de recherche Gmail avec le champ De rempli et le lien Créer un filtre](/images/orpi-gmail-creer-filtre.png)
+    </Frame>
 
     <Tip>
       Si la même boîte reçoit aussi des demandes de vente, ajoutez un critère pour ne garder que la location : par exemple votre adresse dédiée à la location dans le champ **À**. En cas de doute, l'équipe Uplace choisit le bon critère avec vous.
