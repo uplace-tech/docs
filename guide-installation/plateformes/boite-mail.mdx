@@ -1,27 +1,25 @@
 ---
 title: "Rediriger les prises de contact depuis ma boîte mail"
-sidebarTitle: "Orpi"
-description: "Quand l'adresse de contact d'une plateforme ne se modifie pas, comme sur orpi.com, la redirection passe par un transfert automatique depuis votre messagerie."
-icon: "house"
+sidebarTitle: "Depuis ma boîte mail"
+description: "Quand l'adresse de contact d'une plateforme ne se modifie pas, la redirection passe par un transfert automatique depuis votre messagerie."
+icon: "envelope"
 ---
 
-Site concerné : [orpi.com](https://www.orpi.com/). Messagerie concernée : votre boîte Gmail en `@orpi.com`.
-
-La même méthode vaut pour toute autre plateforme dont vous ne pouvez pas remplacer l'adresse de contact.
+Plateformes concernées : celles dont vous ne pouvez pas remplacer l'adresse de contact par votre e-mail automatique. Messagerie concernée : votre boîte Gmail.
 
 <Note>
   Munissez-vous de votre **e-mail automatique** `nom-de-votre-agence@inbox.uplace.fr` : voir [Rediriger les prises de contact](/guide-installation/prises-de-contact).
 </Note>
 
-<Warning>
-  **Vous ne pouvez pas remplacer votre adresse de contact sur orpi.com par votre e-mail automatique.** Orpi France ne gère que des adresses en `@orpi.com`. Les demandes continuent donc d'arriver sur votre adresse Orpi, et c'est votre messagerie qui les **transfère automatiquement** vers Uplace.
-</Warning>
+<Info>
+  **Quand utiliser cette méthode ?** Quand une plateforme ou un réseau n'accepte pas votre e-mail automatique comme adresse de contact. Les demandes continuent alors d'arriver sur votre adresse habituelle, et c'est votre messagerie qui les **transfère automatiquement** vers Uplace.
+</Info>
 
 ## Avant de commencer
 
-- Faites la manipulation **sur un ordinateur**, depuis la boîte Gmail `@orpi.com` qui reçoit les demandes de location du site Orpi.
-- Si ces demandes arrivent sur une **adresse partagée** (un groupe Google, par exemple `location.votre-agence@orpi.com`), faites la manipulation depuis la boîte Gmail d'**un seul** collaborateur qui reçoit ces demandes.
-- Repérez une **demande de location récente** reçue du site Orpi : elle sert à créer le filtre à l'étape 3.
+- Faites la manipulation **sur un ordinateur**, depuis la boîte Gmail qui reçoit les demandes de location de la plateforme.
+- Si ces demandes arrivent sur une **adresse partagée** (un groupe Google, par exemple `location@votre-agence.fr`), faites la manipulation depuis la boîte Gmail d'**un seul** collaborateur qui reçoit ces demandes.
+- Repérez une **demande de location récente** reçue de la plateforme : elle sert à créer le filtre à l'étape 3.
 
 ## Étapes
 
@@ -30,19 +28,19 @@ La même méthode vaut pour toute autre plateforme dont vous ne pouvez pas rempl
     Dans Gmail, cliquez sur **Paramètres** (la roue crantée en haut à droite), puis sur **Voir tous les paramètres**.
 
     <Frame caption="Cliquez sur la roue crantée, puis sur « Voir tous les paramètres »">
-      ![Roue crantée de Gmail et bouton Voir tous les paramètres](/images/orpi-gmail-parametres-1.png)
+      ![Roue crantée de Gmail et bouton Voir tous les paramètres](/images/transfert-gmail-parametres.png)
     </Frame>
 
     Ouvrez l'onglet **Transfert et POP/IMAP**. Dans la section **Transfert**, cliquez sur **Ajouter une adresse de transfert**.
 
     <Frame caption="Dans l'onglet « Transfert et POP/IMAP », cliquez sur « Ajouter une adresse de transfert »">
-      ![Onglet Transfert et POP/IMAP des paramètres Gmail avec le bouton Ajouter une adresse de transfert](/images/orpi-gmail-onglet-transfert-1.png)
+      ![Onglet Transfert et POP/IMAP des paramètres Gmail avec le bouton Ajouter une adresse de transfert](/images/transfert-gmail-onglet.png)
     </Frame>
 
     Collez votre e-mail automatique, puis cliquez sur **Suivant** > **Continuer** > **OK**.
 
     <Frame caption="Collez votre e-mail automatique, puis cliquez sur « Suivant »">
-      ![Fenêtre Ajouter une adresse de transfert avec l'e-mail automatique saisi et le bouton Suivant](/images/orpi-gmail-ajout-adresse-1.png)
+      ![Fenêtre Ajouter une adresse de transfert avec l'e-mail automatique saisi et le bouton Suivant](/images/transfert-gmail-ajout-adresse.png)
     </Frame>
 
     <Note>
@@ -53,16 +51,16 @@ La même méthode vaut pour toute autre plateforme dont vous ne pouvez pas rempl
     Actualisez la page et revenez dans l'onglet **Transfert et POP/IMAP**. Vérifiez que l'option **Désactiver le transfert** reste sélectionnée.
 
     <Warning>
-      Ne sélectionnez pas **Transférer une copie des messages reçus à** : tous vos e-mails partiraient vers Uplace, pas seulement les demandes du site Orpi.
+      Ne sélectionnez pas **Transférer une copie des messages reçus à** : tous vos e-mails partiraient vers Uplace, pas seulement les demandes de location.
     </Warning>
   </Step>
-  <Step title="Créer le filtre des demandes du site Orpi">
+  <Step title="Créer le filtre des demandes de location">
     Ouvrez la demande de location repérée plus tôt et relevez l'adresse de l'expéditeur, sur la ligne **De**.
 
     Dans la barre de recherche de Gmail, cliquez sur l'icône **Afficher les options de recherche**.
 
     <Frame caption="L'icône des options de recherche, à droite de la barre de recherche">
-      ![Barre de recherche Gmail avec l'icône Afficher les options de recherche](/images/orpi-gmail-options-recherche-1.png)
+      ![Barre de recherche Gmail avec l'icône Afficher les options de recherche](/images/transfert-gmail-options-recherche.png)
     </Frame>
 
     Renseignez deux critères :
@@ -77,7 +75,7 @@ La même méthode vaut pour toute autre plateforme dont vous ne pouvez pas rempl
     Cliquez sur **Rechercher** pour contrôler que seules les demandes de location ressortent, puis sur **Créer un filtre**, en bas de la fenêtre des options de recherche.
 
     <Frame caption="Renseignez les champs « De » et « Contient les mots » (ici des valeurs d'exemple), puis cliquez sur « Créer un filtre »">
-      ![Options de recherche Gmail avec les champs De et Contient les mots remplis et le lien Créer un filtre](/images/orpi-gmail-creer-filtre-1.png)
+      ![Options de recherche Gmail avec les champs De et Contient les mots remplis et le lien Créer un filtre](/images/transfert-gmail-filtre.png)
     </Frame>
 
     <Tip>
@@ -88,19 +86,19 @@ La même méthode vaut pour toute autre plateforme dont vous ne pouvez pas rempl
     Dans la liste des actions, cochez **Transférer** et sélectionnez votre e-mail automatique. Cochez aussi **Supprimer**, puis cliquez sur **Créer un filtre**.
 
     <Frame caption="Cochez « Transférer » et « Supprimer », puis cliquez sur « Créer un filtre ». Votre e-mail automatique se choisit sur la ligne « Transférer »">
-      ![Liste des actions du filtre Gmail avec les lignes Transférer et Supprimer et le bouton Créer un filtre](/images/orpi-gmail-actions-filtre.png)
+      ![Liste des actions du filtre Gmail avec les lignes Transférer et Supprimer et le bouton Créer un filtre](/images/transfert-gmail-actions.png)
     </Frame>
 
-    Ne cochez aucune autre action. Les demandes sont transférées à Uplace, où vous les traitez ; dans votre boîte Orpi, elles partent à la corbeille.
+    Ne cochez aucune autre action. Les demandes sont transférées à Uplace, où vous les traitez ; dans votre boîte mail, elles partent à la corbeille.
   </Step>
 </Steps>
 
 ## Vérifier que tout fonctionne
 
-Le filtre ne s'applique qu'aux **nouveaux messages**. À la prochaine demande de location reçue du site Orpi, vérifiez qu'elle apparaît dans Uplace : sur la fiche du lot, section **Prises de contact**, ou en [lot en attente](/lots-en-attente) si le bien n'existe pas encore dans Uplace.
+Le filtre ne s'applique qu'aux **nouveaux messages**. À la prochaine demande de location reçue de la plateforme, vérifiez qu'elle apparaît dans Uplace : sur la fiche du lot, section **Prises de contact**, ou en [lot en attente](/lots-en-attente) si le bien n'existe pas encore dans Uplace.
 
 <Note>
-  Cette page ne couvre que les demandes du **site orpi.com**. Vos autres plateformes (SeLoger, Leboncoin, Bien'ici...) se règlent une par une : voir [Rediriger les prises de contact](/guide-installation/prises-de-contact).
+  Cette méthode ne concerne que les plateformes dont l'adresse de contact ne se modifie pas. Si plusieurs plateformes sont dans ce cas, répétez les étapes 3 et 4 pour chacune. Les autres plateformes (SeLoger, Leboncoin, Bien'ici...) se règlent une par une : voir [Rediriger les prises de contact](/guide-installation/prises-de-contact).
 </Note>
 
 ## Erreurs fréquentes à éviter
@@ -114,20 +112,20 @@ Le filtre ne s'applique qu'aux **nouveaux messages**. À la prochaine demande de
 ## Questions fréquentes
 
 <AccordionGroup>
-  <Accordion title="Pourquoi ne pas simplement changer l'adresse de contact sur orpi.com ?">
-    Parce qu'Orpi France n'accepte pas d'adresse de contact extérieure à `orpi.com`. Le transfert automatique depuis votre messagerie est la façon de faire entrer ces demandes dans Uplace sans toucher à votre adresse Orpi.
+  <Accordion title="Pourquoi ne pas simplement changer l'adresse de contact sur la plateforme ?">
+    Parce que certaines plateformes et certains réseaux n'acceptent pas d'adresse de contact extérieure à leur propre domaine. Le transfert automatique depuis votre messagerie fait entrer ces demandes dans Uplace sans toucher à votre adresse de contact.
   </Accordion>
 
-  <Accordion title="Est-ce que je continue à recevoir les demandes dans ma boîte Orpi ?">
-    Non. Avec l'action **Supprimer**, chaque demande transférée à Uplace part à la corbeille de votre boîte Orpi, où Gmail la conserve 30 jours. Vous la retrouvez et la traitez dans Uplace.
+  <Accordion title="Est-ce que je continue à recevoir les demandes dans ma boîte mail ?">
+    Non. Avec l'action **Supprimer**, chaque demande transférée à Uplace part à la corbeille de votre boîte mail, où Gmail la conserve 30 jours. Vous la retrouvez et la traitez dans Uplace.
   </Accordion>
 
   <Accordion title="Je ne trouve pas l'option de transfert dans Gmail, ou l'ajout de l'adresse est refusé">
-    Les comptes `@orpi.com` sont administrés par Orpi France, et un administrateur peut désactiver le transfert automatique vers une adresse extérieure. Contactez l'équipe Uplace : nous regardons avec vous quelle solution mettre en place.
+    Si votre compte Gmail est administré par votre réseau ou votre entreprise, un administrateur peut désactiver le transfert automatique vers une adresse extérieure. Contactez l'équipe Uplace : nous regardons avec vous quelle solution mettre en place.
   </Accordion>
 
   <Accordion title="Une demande classée en spam est-elle transférée ?">
-    Non. Gmail ne transfère pas les messages qu'il classe en spam. Si une demande du site Orpi manque dans Uplace, vérifiez votre dossier **Spam**.
+    Non. Gmail ne transfère pas les messages qu'il classe en spam. Si une demande manque dans Uplace, vérifiez votre dossier **Spam**.
   </Accordion>
 
   <Accordion title="Comment arrêter le transfert ?">

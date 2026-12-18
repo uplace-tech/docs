@@ -57,7 +57,7 @@
               "guide-installation/plateformes/jinka",
               "guide-installation/plateformes/immojeune",
               "guide-installation/plateformes/carte-des-colocs",
-              "guide-installation/plateformes/orpi",
+              "guide-installation/plateformes/boite-mail",
               "guide-installation/plateformes/laforet"
             ]
           }
@@ -320,6 +320,11 @@
     {
       "source": "/guide-installation/prises-de-contact/naxos",
       "destination": "/guide-installation/logiciels/naxos",
+      "permanent": true
+    },
+    {
+      "source": "/guide-installation/plateformes/orpi",
+      "destination": "/guide-installation/plateformes/boite-mail",
       "permanent": true
     }
   ],
