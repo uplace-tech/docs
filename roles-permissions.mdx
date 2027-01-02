@@ -17,6 +17,10 @@ Comprendre ce que chaque membre de l'organisation peut faire, pour attribuer le 
 
 Uplace distingue cinq rôles. Ils fonctionnent en poupées russes : chaque rôle reprend les droits du précédent, moins un périmètre bien identifié.
 
+<Info>
+  Cette page décrit les droits en **affiliation par lot**, où chaque bien a son responsable. Si votre agence travaille par contacts, lisez aussi **En affiliation par contacts**, plus bas.
+</Info>
+
 <CardGroup cols={2}>
   <Card title="Propriétaire" icon="crown">
     Le créateur du compte. Accès à tout, sans exception.
@@ -35,7 +39,7 @@ Uplace distingue cinq rôles. Ils fonctionnent en poupées russes : chaque rôle
   </Card>
 
   <Card title="Opérateur" icon="user-clock">
-    Comme l'Utilisateur, mais ne crée pas de lot et n'en débloque jamais.
+    Comme l'Utilisateur, mais ne peut ni débloquer, ni créer, ni marquer un lot comme loué, ni partager un dossier.
   </Card>
 </CardGroup>
 
@@ -79,12 +83,14 @@ En revanche, sur ses propres lots, il dispose de **tous les droits** : créer un
 
 ### Opérateur
 
-L'Opérateur fonctionne comme un Utilisateur, avec deux différences :
+L'Opérateur fonctionne comme un Utilisateur, avec quatre différences :
 
 - il ne peut **en aucun cas débloquer un lot**, car il n'a pas accès à cette section ;
-- il ne peut pas non plus **créer un lot**.
+- il ne peut pas **créer un lot** ;
+- il ne peut pas **marquer un lot comme loué**, ni le remettre à la location ;
+- il ne peut pas **partager un dossier candidat**, ni épingler une candidature en favori.
 
-C'est un rôle d'exécution pure : il attend qu'un lot lui soit confié, puis travaille dessus normalement. Il peut consulter les dossiers, valider ou refuser une candidature, planifier une visite, marquer le lot comme loué. Il dispose également de ses statistiques et de sa messagerie.
+C'est un rôle d'exécution pure : il attend qu'un lot lui soit confié, puis travaille dessus normalement. Il peut consulter les dossiers, valider ou refuser une candidature, planifier une visite. Il dispose également de ses statistiques et de sa messagerie.
 
 ## Tableau récapitulatif
 
@@ -94,13 +100,24 @@ C'est un rôle d'exécution pure : il attend qu'un lot lui soit confié, puis tr
 | Onglet Mon agence | Oui | Oui | Oui | Non | Non |
 | Voir tous les lots de l'agence | Oui | Oui | Oui | Ses lots | Ses lots |
 | Débloquer un lot en attente | Oui | Oui | Oui | S'il en est gestionnaire | Jamais |
-| Créer un lot | Oui | Oui | Oui | Oui | Oui |
+| Créer un lot | Oui | Oui | Oui | Oui | Jamais |
 | Valider ou refuser une candidature | Oui | Oui | Oui | Sur ses lots | Sur ses lots |
 | Planifier et sous-traiter une visite | Oui | Oui | Oui | Sur ses lots | Sur ses lots |
-| Marquer comme loué, archiver | Oui | Oui | Oui | Sur ses lots | Sur ses lots |
-| Consulter, télécharger et partager un dossier candidat | Oui | Oui | Oui | Sur ses lots | Sur ses lots |
+| Marquer comme loué, remettre à la location | Oui | Oui | Oui | Sur ses lots | Jamais |
+| Archiver un lot | Oui | Oui | Oui | Sur ses lots | Sur ses lots |
+| Consulter et télécharger un dossier candidat | Oui | Oui | Oui | Sur ses lots | Sur ses lots |
+| Partager un dossier candidat | Oui | Oui | Oui | Sur ses lots | Jamais |
 | Statistiques | Agence | Agence | Agence | Les siennes | Les siennes |
 | Messagerie et contacts | Agence | Agence | Agence | Les siens | Les siens |
+
+## En affiliation par contacts
+
+Quand votre agence travaille [par contacts](/mode-affiliation), les lots sont partagés par toute l'équipe et chaque contact a son négociateur. Quatre règles changent :
+
+- **L'Utilisateur et l'Opérateur voient tous les lots de l'agence**, mais seulement leurs propres contacts, candidatures et visites.
+- **Débloquer, créer, modifier, marquer comme loué ou remettre un lot à la location** est réservé au Propriétaire, aux Administrateurs et aux Responsables.
+- **Archiver un lot sans le louer** est réservé au Propriétaire et aux Administrateurs.
+- **Valider ou refuser une candidature** revient au négociateur de cette candidature, au Propriétaire et aux Administrateurs.
 
 ## Le cas particulier du déblocage de lot
 
@@ -143,7 +160,7 @@ Cette notion de gestionnaire n'est pas saisie dans Uplace : elle est **récupér
   </Accordion>
 
   <Accordion title="Quelle différence exacte entre Utilisateur et Opérateur ?">
-    Deux différences. L'Opérateur ne peut **jamais débloquer un lot**, quelles que soient les circonstances, et il ne peut pas **créer de lot**. Pour tout le reste, leurs droits sont identiques : ils travaillent l'un comme l'autre uniquement sur leur propre périmètre.
+    L'Opérateur ne peut **jamais débloquer un lot**, quelles que soient les circonstances. Il ne peut pas non plus **créer de lot**, **marquer un lot comme loué**, ni **partager un dossier candidat**. En affiliation par lot, ils travaillent l'un comme l'autre uniquement sur leur propre périmètre.
   </Accordion>
 
   <Accordion title="Un Responsable peut-il voir les lots de ses collègues ?">
