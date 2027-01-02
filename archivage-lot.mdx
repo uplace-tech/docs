@@ -1,7 +1,7 @@
 ---
 title: "Archivage d'un lot"
 sidebarTitle: "Archivage d'un lot"
-description: "Retirer définitivement un lot du marché tout en conservant son historique."
+description: "Retirer un lot du marché en conservant son historique, et le remettre à la location si besoin."
 icon: "box-archive"
 ---
 
@@ -10,15 +10,15 @@ icon: "box-archive"
 Sortir un lot du pipeline actif quand il n'a plus vocation à être commercialisé : mandat terminé, bien retiré par le propriétaire, projet abandonné.
 
 <Warning>
-  **L'archivage est irréversible.** Il n'existe aucun moyen de désarchiver un lot. Avant de confirmer, assurez-vous que c'est bien ce que vous voulez faire.
+  **L'archivage clôt le parcours et écrit aux candidats.** Les candidatures en cours reçoivent l'e-mail de clôture, et les inscrits à une visite à venir reçoivent l'annulation. Ces envois ne se rattrapent pas. Ce n'est donc pas une sortie discrète : ne l'utilisez pas comme une mise en pause.
 </Warning>
 
-<Warning>
-  **L'archivage clôt le parcours et écrit aux candidats.** Les candidatures en cours reçoivent l'e-mail de clôture, et les inscrits à une visite à venir reçoivent l'annulation. Ce n'est donc pas une sortie discrète : ne l'utilisez pas comme une mise en pause.
-</Warning>
+<Info>
+  **Un lot archivé peut être remis à la location** avec **Réactiver le lot**, depuis sa fiche. L'opération consomme un crédit. Voir plus bas **Remettre un lot archivé à la location**.
+</Info>
 
 <Note>
-  **Où trouver cette fonctionnalité ?** Fiche du lot \> **Actions du lot** \> **Gestion du lot** \> **Archiver le lot**, _« Retirer le lot du pipeline actif »_.
+  **Où trouver cette fonctionnalité ?** Fiche du lot > **Actions du lot** > **Gestion du lot** > **Archiver le lot**, _« Retirer le lot du pipeline actif »_.
 </Note>
 
 <Info>
@@ -35,7 +35,7 @@ Les deux actions sortent le lot du marché, mais elles ne racontent pas la même
 | **Candidat retenu** | Vous en désignez un | Aucun |
 | **Communications aux candidats** | E-mail de félicitations au retenu, e-mail de clôture aux autres | E-mail de clôture à tous les candidats |
 | **Comptabilisé comme une location** | Oui, dans vos [statistiques](/statistiques) | Non |
-| **Réversible** | Sans objet | **Non, jamais** |
+| **Remise à la location** | **Réactiver le lot**, un crédit consommé | **Réactiver le lot**, un crédit consommé |
 
 <Note>
   **Les deux actions clôturent le parcours et écrivent aux candidats.** C'est le point commun qu'on oublie souvent : archiver n'est pas une sortie discrète. Les candidats en cours reçoivent le même e-mail de clôture qu'à une mise en location, avec la **suggestion automatique d'autres lots** de votre portefeuille. Voir [Décision finale & mise en location](/marquer-loue).
@@ -56,7 +56,7 @@ Les deux actions sortent le lot du marché, mais elles ne racontent pas la même
 
     - la **suppression de toutes les visites à venir** sur ce lot, dont les inscrits sont prévenus ;
     - le passage en **archivé** des candidatures encore en cours, dont les candidats sont informés ;
-    - le rappel que **l'action est irréversible**.
+    - la mention **« Cette action est irréversible »** : elle vaut pour les visites supprimées et les e-mails envoyés. Le lot, lui, peut être remis à la location.
   </Step>
   <Step title="Confirmer explicitement">
     Cochez la case **« Je souhaite archiver le lot »**. Tant qu'elle n'est pas cochée, le bouton reste inactif.
@@ -67,7 +67,7 @@ Les deux actions sortent le lot du marché, mais elles ne racontent pas la même
 </Steps>
 
 <Note>
-  La case à cocher n'est pas une formalité : c'est le garde-fou qui vous évite d'archiver un lot d'un clic malheureux sur une action sans retour.
+  La case à cocher n'est pas une formalité : c'est le garde-fou qui vous évite d'archiver un lot d'un clic malheureux, alors que les candidats sont prévenus aussitôt.
 </Note>
 
 ## Ce qui se passe pour les visites et les candidatures
@@ -90,11 +90,24 @@ Les deux actions sortent le lot du marché, mais elles ne racontent pas la même
   </Accordion>
 </AccordionGroup>
 
+## Remettre un lot archivé à la location
+
+Dans **Tous les lots**, filtre **Archivé**, ouvrez la fiche du lot puis cliquez sur **Réactiver le lot**, _« Remettre ce lot à la location »_. La même action existe sur la fiche d'un lot loué.
+
+- **Un crédit est consommé.** Pour une résidence, vous indiquez combien d'unités sont libres : chaque unité libre consomme un crédit, avec un minimum d'un crédit.
+- **Le bien revient sous la forme d'un nouveau lot**, avec sa configuration : adresse, loyer, critères, responsable.
+- **Les anciennes candidatures restent sur la fiche archivée.** Les prises de contact reçues depuis l'archivage sont reprises sur le nouveau lot.
+- **Une seule fiche active par référence** : si un lot actif porte déjà la même référence, la réactivation est refusée.
+
+<Note>
+  **Réactiver le lot** n'est pas accessible au rôle **Opérateur**. En affiliation par contacts, l'action est réservée au **Propriétaire**, aux **Administrateurs** et aux **Responsables**. Voir [Rôles et permissions](/roles-permissions).
+</Note>
+
 ## Un lot archivé ou loué reçoit encore des demandes
 
 Si une annonce est restée en ligne sur un portail, Uplace vous le signale à l'ouverture du Dashboard, dans la fenêtre **Vous recevez encore des demandes** : _« Ces biens sont archivés ou loués mais reçoivent toujours des demandes via les portails. »_ Pour chaque bien, la fenêtre indique le portail d'origine et le nombre de demandes reçues, et propose quatre actions :
 
-- **Réactiver le bien** le remet en ligne ;
+- **Réactiver le bien** le remet à la location et consomme un crédit ;
 - **Je retire mon bien des plateformes** confirme qu'il n'est plus disponible ;
 - **Voir la fiche** ouvre le lot ;
 - **Plus tard** reporte la décision.
@@ -102,7 +115,7 @@ Si une annonce est restée en ligne sur un portail, Uplace vous le signale à l'
 ## Bonnes pratiques recommandées
 
 <Tip>
-  - **Archivez quand la décision est prise, pas « en attendant »** : l'action est définitive, et vos candidats sont prévenus immédiatement. Vous ne pourrez ni revenir en arrière, ni rattraper les e-mails partis.
+  - **Archivez quand la décision est prise, pas « en attendant »** : vos candidats sont prévenus immédiatement, et ces e-mails ne se rattrapent pas. Remettre le lot à la location consomme ensuite un crédit.
   - Vérifiez que vous n'êtes pas en train de confondre avec **Marquer comme loué** : si le bien a trouvé preneur, c'est ce chemin-là qu'il faut prendre.
   - Si le bien est simplement suspendu ou en attente d'une décision du propriétaire, **n'archivez pas**.
   - Relisez la fenêtre de confirmation plutôt que de cocher la case machinalement.
@@ -113,7 +126,7 @@ Si une annonce est restée en ligne sur un portail, Uplace vous le signale à l'
 
 <Warning>
   - **Archiver un lot loué** au lieu de le marquer comme loué : aucun candidat retenu n'est désigné, personne ne reçoit de félicitations, et vos [statistiques](/statistiques) ne comptabilisent pas la mise en location.
-  - Archiver un lot « en attendant » : il n'y a pas de retour en arrière, et les candidats ont déjà été prévenus.
+  - Archiver un lot « en attendant » : les candidats sont prévenus tout de suite, et le remettre à la location consomme un crédit.
   - Écrire aux candidats inscrits à une visite après avoir archivé : Uplace les a déjà prévenus, ils recevraient deux messages.
 </Warning>
 
@@ -130,7 +143,7 @@ Si une annonce est restée en ligne sur un portail, Uplace vous le signale à l'
 
 <AccordionGroup>
   <Accordion title="Puis-je désarchiver un lot ?">
-    Non. L'archivage est **irréversible**, et la fenêtre de confirmation le rappelle explicitement.
+    Oui, avec **Réactiver le lot** sur sa fiche : le bien revient à la location sous la forme d'un nouveau lot, et un crédit est consommé. En revanche, les visites supprimées et les e-mails déjà envoyés aux candidats ne se rattrapent pas.
   </Accordion>
 
   <Accordion title="Quelle différence avec « Marquer comme loué » ?">
@@ -150,6 +163,6 @@ Si une annonce est restée en ligne sur un portail, Uplace vous le signale à l'
   </Accordion>
 
   <Accordion title="Pourquoi dois-je cocher une case avant d'archiver ?">
-    Parce que l'action est sans retour. La case **« Je souhaite archiver le lot »** est là pour vous obliger à confirmer une intention, pas seulement à cliquer.
+    Parce que les visites à venir sont supprimées et les candidats prévenus aussitôt. La case **« Je souhaite archiver le lot »** est là pour vous obliger à confirmer une intention, pas seulement à cliquer.
   </Accordion>
 </AccordionGroup>
